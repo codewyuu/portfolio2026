@@ -30,6 +30,7 @@ Allow: /blogs$
 Allow: /blogs/hawkwatch-build-log$
 Allow: /blogs/vakeel-ai-case-research-engine$
 Allow: /blogs/curslate-performance-journey$
+Allow: /og-image.jpg$
 Allow: /open-graph.png$
 Allow: /pic8.jpeg$
 Allow: /cvportfolio.pdf$
@@ -73,6 +74,7 @@ Allow: /blogs$
 Allow: /blogs/hawkwatch-build-log$
 Allow: /blogs/vakeel-ai-case-research-engine$
 Allow: /blogs/curslate-performance-journey$
+Allow: /og-image.jpg$
 Allow: /open-graph.png$
 Allow: /pic8.jpeg$
 Allow: /cvportfolio.pdf$

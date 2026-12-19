@@ -1,95 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- Main Pages -->
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/open-graph.png</image:loc>
-      <image:title>Yuvraj Sharma - research &amp; opensource</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/projects</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/blogs</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Project Pages -->
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/projects/hawkwatch</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/hawkwatch.gif</image:loc>
-      <image:title>HawkWatch - AI-Powered Real-Time Surveillance</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/projects/vakeel-ai</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/vakeelai.png</image:loc>
-      <image:title>Vakeel AI - Legal Research Engine</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/projects/curslate</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Blog Posts -->
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/blogs/hawkwatch-build-log</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/mag1a.png</image:loc>
-      <image:title>HawkWatch: Revolutionizing Security with AI-Powered Real-Time Surveillance</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/blogs/vakeel-ai-case-research-engine</loc>
-    <lastmod>2025-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/mag2a.png</image:loc>
-      <image:title>Inside Vakeel AI: Building Legal Search for 5.2 Crore+ Cases</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://yuvrajsharma.vercel.app/blogs/curslate-performance-journey</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://yuvrajsharma.vercel.app/mag3a.png</image:loc>
-      <image:title>CurSlate Performance Journey: 40% Faster Browser Translation</image:title>
-    </image:image>
-  </url>
-
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://yuvrajsharma.vercel.app/</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/projects</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/projects/hawkwatch</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/projects/vakeel-ai</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/projects/curslate</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/blogs</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/blogs/hawkwatch-build-log</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/blogs/vakeel-ai-case-research-engine</loc></url>
+  <url><loc>https://yuvrajsharma.vercel.app/blogs/curslate-performance-journey</loc></url>
 </urlset>

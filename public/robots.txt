@@ -1,10 +1,95 @@
-# Robots.txt for Yuvraj Sharma Portfolio
-# Allow all crawlers to access all content
 User-agent: *
 Allow: /
+# How this site's content may be used (contentsignals.org): yes to search
+# results and to AI answers that read a page live.
+Content-Signal: search=yes, ai-input=yes
 
-# Sitemaps
 Sitemap: https://yuvrajsharma.vercel.app/sitemap.xml
 
-# Host declaration (helps with canonicalization)
-Host: https://yuvrajsharma.vercel.app
+# door-policy:robots
+# Yuvraj Sharma allows search engines and AI agents to read the portfolio pages
+# and selected project/blog media listed below.
+
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: Claude-Agent
+User-agent: Perplexity-User
+User-agent: Google-Agent
+User-agent: Google-GeminiNotebook
+User-agent: meta-externalfetcher
+User-agent: Amzn-User
+User-agent: cohere-ai
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+Allow: /projects$
+Allow: /projects/hawkwatch$
+Allow: /projects/vakeel-ai$
+Allow: /projects/curslate$
+Allow: /blogs$
+Allow: /blogs/hawkwatch-build-log$
+Allow: /blogs/vakeel-ai-case-research-engine$
+Allow: /blogs/curslate-performance-journey$
+Allow: /open-graph.png$
+Allow: /pic8.jpeg$
+Allow: /cvportfolio.pdf$
+Allow: /hawkwatch.gif$
+Allow: /vakeelai.png$
+Allow: /mag1a.png$
+Allow: /mag2a.png$
+Allow: /mag3a.png$
+Allow: /ceptra.png$
+Allow: /lamarr.png$
+Allow: /stealth.png$
+Allow: /turboml.jpg$
+Allow: /$
+Disallow: /
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: meta-webindexer
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: YouBot
+Allow: /projects$
+Allow: /projects/hawkwatch$
+Allow: /projects/vakeel-ai$
+Allow: /projects/curslate$
+Allow: /blogs$
+Allow: /blogs/hawkwatch-build-log$
+Allow: /blogs/vakeel-ai-case-research-engine$
+Allow: /blogs/curslate-performance-journey$
+Allow: /open-graph.png$
+Allow: /pic8.jpeg$
+Allow: /cvportfolio.pdf$
+Allow: /hawkwatch.gif$
+Allow: /vakeelai.png$
+Allow: /mag1a.png$
+Allow: /mag2a.png$
+Allow: /mag3a.png$
+Allow: /ceptra.png$
+Allow: /lamarr.png$
+Allow: /stealth.png$
+Allow: /turboml.jpg$
+Allow: /$
+Disallow: /
+Content-Signal: search=yes, ai-input=yes
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes
+# /door-policy:robots
